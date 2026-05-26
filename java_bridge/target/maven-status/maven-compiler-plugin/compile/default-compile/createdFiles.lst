@@ -1,0 +1,7 @@
+com\neomofox\javabridge\Content.class
+com\neomofox\javabridge\Target.class
+com\neomofox\javabridge\PlatformEvent.class
+com\neomofox\javabridge\Source.class
+com\neomofox\javabridge\BridgeApplication.class
+com\neomofox\javabridge\SendRequest.class
+com\neomofox\javabridge\BridgeController.class
